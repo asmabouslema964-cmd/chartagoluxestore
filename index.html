@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARTHAGO LUXE | International Fashion Accessories - Tunisia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        🇹🇳 Fast Delivery Across All 24 Governorates of Tunisia | Cash on Delivery Available
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">CARTHAGO<span>LUXE</span></a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#about">Our Style</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Open Cart">
+                    🛍️ <span id="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <span class="badge">New 2026 Collection</span>
+            <h1>Global Trends, Curated for Every Generation.</h1>
+            <p>Elevate your everyday look with international fashion accessories. From timeless watches for adults to playful pieces for kids—delivered straight to your door in Tunisia.</p>
+            <div class="hero-btns">
+                <a href="#shop" class="btn btn-primary">Explore Collection</a>
+                <a href="#contact" class="btn btn-outline">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop / Products Section -->
+    <section id="shop" class="shop-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trending Accessories</h2>
+                <p>Filter by age group and style</p>
+            </div>
+
+            <!-- Category Filter Buttons -->
+            <div class="filter-bar" id="filter-bar">
+                <button class="filter-btn active" data-category="all">All Ages</button>
+                <button class="filter-btn" data-category="women">Women</button>
+                <button class="filter-btn" data-category="men">Men</button>
+                <button class="filter-btn" data-category="teens">Teens & Youth</button>
+                <button class="filter-btn" data-category="kids">Kids</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="product-grid"></div>
+        </div>
+    </section>
+
+    <!-- Value Proposition Banner -->
+    <section id="about" class="features-section">
+        <div class="container features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🌍</div>
+                <h3>International Trends</h3>
+                <p>Sourced from Milan, Paris, and Seoul fashion capitals.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>24-48h Tunisia Delivery</h3>
+                <p>Express shipping to Tunis, Sousse, Sfax, and beyond.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💵</div>
+                <h3>Pay on Delivery</h3>
+                <p>Inspect your accessories before paying in TND.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-wrapper">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>Have questions about sizing, bulk orders, or delivery in Tunisia? Send us a message and our team will reply within 2 hours.</p>
+                <ul class="contact-details">
+                    <li>📍 Lac 2, Les Berges du Lac, Tunis, Tunisia</li>
+                    <li>📞 +216 71 000 000</li>
+                    <li>✉️ contact@carthagoluxe.tn</li>
+                    <li>🕒 Mon - Sat: 9:00 AM - 7:00 PM</li>
+                </ul>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="e.g. Amine Ben Ali" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (Tunisia)</label>
+                    <input type="tel" id="phone" placeholder="e.g. +216 55 123 456" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="How can we help you?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                <p id="form-feedback" class="form-feedback"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">CARTHAGO<span>LUXE</span></a>
+                <p>Bringing international fashion accessories to every generation across Tunisia.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#shop">Shop All</a>
+                <a href="#about">Delivery Info</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h4>Categories</h4>
+                <a href="#shop">Women's Jewelry</a>
+                <a href="#shop">Men's Watches & Belts</a>
+                <a href="#shop">Teen Streetwear</a>
+                <a href="#shop">Kids Accessories</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Carthago Luxe Tunisia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Slide-out Shopping Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Shopping Bag</h3>
+            <button class="close-cart" id="close-cart-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">0.00 TND</span>
+            </div>
+            <button class="btn btn-primary full-width" id="checkout-btn">Order Now (Cash on Delivery)</button>
+        </div>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Item added to bag!</div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
